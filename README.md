@@ -335,11 +335,3 @@ frontend/           Angular 18 dashboard (stat cards, queue, nodes, cost, submit
 reports/            generated replay outputs (replay_A/B.json, compare.json)
 var/                runtime journal (git-ignored; delete for a fresh start)
 ```
-
-## Tooling note
-
-Built with AI-assisted tooling (Kilo CLI): I drove the architecture, the
-decision log above, and the review of every generated line; the code is
-written to be explainable in an interview — small modules, one pattern
-(event sourcing) doing the heavy lifting, and every number in this README
-reproduces with the commands above.
