@@ -1,0 +1,123 @@
+{
+  "policy": "A: fair-share, cost-aware",
+  "seed": 42,
+  "window_seconds": 580360.3,
+  "data": {
+    "total_rows": 494,
+    "accepted": 492,
+    "duplicates": 14,
+    "non_utc": 15,
+    "out_of_order": 15,
+    "rejected": [
+      [
+        88,
+        "invalid gpus=3 (contract: 1/2/4/8)"
+      ],
+      [
+        393,
+        "invalid gpus=16 (contract: 1/2/4/8)"
+      ]
+    ]
+  },
+  "jobs": {
+    "submitted_rows": 494,
+    "accepted": 478,
+    "outcomes": {
+      "succeeded": 432,
+      "cancelled": 16,
+      "failed": 30
+    }
+  },
+  "wait_minutes": {
+    "overall": {
+      "p50": 6.1,
+      "p90": 109.65,
+      "p95": 129.93,
+      "p99": 141.13
+    },
+    "per_team": {
+      "forecast": {
+        "p50": 0.24,
+        "p90": 6.88,
+        "p95": 7.95,
+        "p99": 17.44
+      },
+      "nlp": {
+        "p50": 4.51,
+        "p90": 7.82,
+        "p95": 9.62,
+        "p99": 25.78
+      },
+      "platform": {
+        "p50": 0.0,
+        "p90": 83.72,
+        "p95": 106.69,
+        "p99": 132.0
+      },
+      "speech": {
+        "p50": 5.19,
+        "p90": 13.82,
+        "p95": 20.4,
+        "p99": 102.0
+      },
+      "vision": {
+        "p50": 50.99,
+        "p90": 123.3,
+        "p95": 136.54,
+        "p99": 142.39
+      }
+    }
+  },
+  "cost": {
+    "teams": [
+      {
+        "team": "speech",
+        "gpu_hours": 985.13,
+        "job_cost": 1049.65,
+        "idle_cost": 21.65,
+        "total": 1071.3
+      },
+      {
+        "team": "vision",
+        "gpu_hours": 380.33,
+        "job_cost": 415.34,
+        "idle_cost": 12.62,
+        "total": 427.96
+      },
+      {
+        "team": "nlp",
+        "gpu_hours": 364.3,
+        "job_cost": 399.6,
+        "idle_cost": 15.16,
+        "total": 414.76
+      },
+      {
+        "team": "platform",
+        "gpu_hours": 192.73,
+        "job_cost": 213.12,
+        "idle_cost": 3.33,
+        "total": 216.46
+      },
+      {
+        "team": "forecast",
+        "gpu_hours": 166.85,
+        "job_cost": 180.46,
+        "idle_cost": 6.74,
+        "total": 187.2
+      }
+    ],
+    "platform": {
+      "fragmentation": 614.65,
+      "failed_launches": 6.5,
+      "min_charge": 0.21,
+      "unattributed_idle": 88.8
+    },
+    "total_cost": 3027.83,
+    "idle_cost": 59.51
+  },
+  "nodes": {
+    "launched": 181,
+    "failed_launches": 8,
+    "peak_alive": 10
+  }
+}

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Runtime state (created by the running broker; delete for a fresh start)
+var/
+
+# Tooling leftovers not part of the project
+debug.log
+
+# Frontend (frontend/.gitignore covers these when working inside it)
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/out-tsc/
+
+# OS
+.DS_Store
+Thumbs.db
